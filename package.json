@@ -1,0 +1,18 @@
+{
+  "name": "etsy-export-service",
+  "version": "0.1.0",
+  "description": "Microservice to scrape an Etsy shop and export product data to an Excel file",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "author": "nidhisingla-git",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "puppeteer": "^21.4.0",
+    "xlsx": "^0.18.5",
+    "morgan": "^1.10.0"
+  }
+}
